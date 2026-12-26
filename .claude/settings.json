@@ -1,0 +1,17 @@
+{
+  "extraKnownMarketplaces": {
+    "ai-dev-digest-market": {
+      "source": {
+        "source": "github",
+        "repo": "OlegYelis/ai-dev-digest-market"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "sdd-engineering@ai-dev-digest-market": true,
+    "engineering-paved-path@ai-dev-digest-market": true,
+    "research-tools@ai-dev-digest-market": true,
+    "architecture-review@ai-dev-digest-market": true
+  }
+}
